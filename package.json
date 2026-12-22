@@ -3,6 +3,6 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "tests": "node --test"
+    "test": "node --test"
   }
 }
